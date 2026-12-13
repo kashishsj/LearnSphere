@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Basics | LearnSphere</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+.course-page {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 30px;
+}
+.course-page h1 {
+  color: #7952e8;
+  font-size: 42px;
+}
+.lesson {
+  background: #f5f1ff;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 18px;
+}
+.lesson h2 {
+  color: #24213f;
+}
+.code {
+  background: #24213f;
+  color: white;
+  padding: 20px;
+  border-radius: 14px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+.back-btn {
+  display: inline-block;
+  color: #7952e8;
+  font-weight: bold;
+  text-decoration: none;
+  margin-bottom: 25px;
+}
+.action-btn {
+  background: #7952e8;
+  color: white;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+.quiz-option {
+  display: block;
+  margin: 12px 0;
+}
+#result {
+  font-weight: bold;
+  margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+<main class="course-page">
+
+<a href="web-development.html" class="back-btn">
+← Back to Course
+</a>
+
+<h1>Module 3: JavaScript Basics</h1>
+<p>Learn variables, functions and interactive webpages.</p>
+
+<div class="lesson">
+<h2>1. What is JavaScript?</h2>
+<p>
+JavaScript is a programming language used to make websites
+interactive and dynamic.
+</p>
+<p>
+It allows us to create buttons, animations, forms and more.
+</p>
+</div>
+
+<div class="lesson">
+<h2>2. JavaScript Variables</h2>
+<p>
+Variables are used to store information.
+We can use let, const and var.
+</p>
+<div class="code">
+let name = "LearnSphere";
+let age = 20;
+const course = "JavaScript";
+
+console.log(name);
+console.log(age);
+console.log(course);
+</div>
+</div>
+
+<div class="lesson">
+<h2>3. JavaScript Functions</h2>
+<p>
+Functions are reusable blocks of code that perform a task.
+</p>
+<div class="code">
+function greet() {
+  alert("Welcome to LearnSphere!");
+}
+
+greet();
+</div>
+</div>
+
+<div class="lesson">
+<h2>4. JavaScript Events</h2>
+<p>
+Events allow a webpage to respond to user actions
+such as clicking a button.
+</p>
+
+<div class="code">
+function showMessage() {
+  document.getElementById("demo").innerText =
+  "Great! JavaScript is working!";
+}
+</div>
+
+<button class="action-btn" onclick="showMessage()">
+Try JavaScript
+</button>
+
+<p id="demo">Click the button to see JavaScript in action.</p>
+</div>
+
+<div class="lesson">
+<h2>5. Test Your Knowledge</h2>
+
+<h3>Which keyword is used to declare a variable in JavaScript?</h3>
+
+<label class="quiz-option">
+<input type="radio" name="answer" value="a"> style
+</label>
+
+<label class="quiz-option">
+<input type="radio" name="answer" value="b"> let
+</label>
+
+<label class="quiz-option">
+<input type="radio" name="answer" value="c"> html
+</label>
+
+<button class="action-btn" onclick="checkAnswer()">
+Submit Answer
+</button>
+
+<p id="result"></p>
+</div>
+
+<a href="web-development.html" class="back-btn">
+← Back to Course
+</a>
+
+</main>
+
+<script>
+function showMessage() {
+  document.getElementById("demo").innerText =
+  "Great! JavaScript is working!";
+}
+
+function checkAnswer() {
+  const selected = document.querySelector(
+    'input[name="answer"]:checked'
+  );
+
+  const result = document.getElementById("result");
+
+  if (!selected) {
+    result.style.color = "orange";
+    result.innerText = "Please select an answer!";
+    return;
+  }
+
+  if (selected.value === "b") {
+    result.style.color = "green";
+    result.innerText = "Correct! Great job! 🎉";
+  } else {
+    result.style.color = "red";
+    result.innerText = "Incorrect. Try again!";
+  }
+}
+</script>
+
+</body>
+</html>

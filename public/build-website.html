@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Build a Website | LearnSphere</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+.course-page {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 30px;
+}
+.course-page h1 {
+  color: #7952e8;
+  font-size: 42px;
+}
+.lesson {
+  background: #f5f1ff;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 18px;
+}
+.code {
+  background: #24213f;
+  color: white;
+  padding: 20px;
+  border-radius: 14px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+.back-btn {
+  display: inline-block;
+  color: #7952e8;
+  font-weight: bold;
+  text-decoration: none;
+  margin-bottom: 25px;
+}
+.action-btn {
+  background: #7952e8;
+  color: white;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+.demo {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  text-align: center;
+  border: 2px solid #e8defe;
+}
+.demo h2 {
+  color: #7952e8;
+}
+.demo input {
+  padding: 12px;
+  width: 80%;
+  max-width: 350px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+.quiz-option {
+  display: block;
+  margin: 12px 0;
+}
+#result {
+  font-weight: bold;
+  margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+<main class="course-page">
+
+<a href="web-development.html" class="back-btn">
+← Back to Course
+</a>
+
+<h1>Module 4: Build a Website</h1>
+<p>Combine HTML, CSS and JavaScript to create your own website.</p>
+
+<div class="lesson">
+<h2>1. Plan Your Website</h2>
+<p>
+Every website starts with a plan. Decide what your
+website is about and what information it should contain.
+</p>
+<p>Our project: Create a personal portfolio website.</p>
+</div>
+
+<div class="lesson">
+<h2>2. Create the Structure with HTML</h2>
+<p>
+HTML creates the structure of your webpage.
+We can add headings, paragraphs, images and links.
+</p>
+<div class="code">
+&lt;header&gt;
+  &lt;h1&gt;My Portfolio&lt;/h1&gt;
+&lt;/header&gt;
+
+&lt;section&gt;
+  &lt;h2&gt;About Me&lt;/h2&gt;
+  &lt;p&gt;Welcome to my website!&lt;/p&gt;
+&lt;/section&gt;
+</div>
+</div>
+
+<div class="lesson">
+<h2>3. Style Your Website with CSS</h2>
+<p>
+CSS makes your website attractive with colors,
+fonts, spacing and layouts.
+</p>
+<div class="code">
+body {
+  font-family: Arial;
+  background: lavender;
+  text-align: center;
+}
+
+h1 {
+  color: purple;
+  padding: 20px;
+}
+</div>
+</div>
+
+<div class="lesson">
+<h2>4. Add Interactivity with JavaScript</h2>
+<p>
+JavaScript makes your website interactive.
+Try the portfolio demonstration below.
+</p>
+
+<div class="demo">
+<h2>My Portfolio</h2>
+<p>Hello! Welcome to my personal website.</p>
+
+<input type="text" id="visitorName"
+placeholder="Enter your name">
+
+<br>
+
+<button class="action-btn" onclick="welcomeVisitor()">
+Say Hello
+</button>
+
+<p id="welcomeMessage">Your message will appear here.</p>
+</div>
+</div>
+
+<div class="lesson">
+<h2>5. Test Your Knowledge</h2>
+
+<h3>Which technology is used to add interactivity to a website?</h3>
+
+<label class="quiz-option">
+<input type="radio" name="answer" value="a"> HTML
+</label>
+
+<label class="quiz-option">
+<input type="radio" name="answer" value="b"> CSS
+</label>
+
+<label class="quiz-option">
+<input type="radio" name="answer" value="c"> JavaScript
+</label>
+
+<button class="action-btn" onclick="checkAnswer()">
+Submit Answer
+</button>
+
+<p id="result"></p>
+</div>
+
+<div class="lesson">
+<h2>Congratulations! 🎉</h2>
+<p>
+You have reached the final module of Web Development.
+You have learned HTML, CSS, JavaScript and how
+to combine them to build a website.
+</p>
+</div>
+
+<a href="web-development.html" class="back-btn">
+← Back to Course
+</a>
+
+</main>
+
+<script>
+function welcomeVisitor() {
+  const name = document.getElementById("visitorName").value.trim();
+  const message = document.getElementById("welcomeMessage");
+
+  if (name === "") {
+    message.innerText = "Please enter your name first!";
+  } else {
+    message.innerText = "Hello " + name + "! Welcome to my portfolio! 🎉";
+  }
+}
+
+function checkAnswer() {
+  const selected = document.querySelector(
+    'input[name="answer"]:checked'
+  );
+
+  const result = document.getElementById("result");
+
+  if (!selected) {
+    result.style.color = "orange";
+    result.innerText = "Please select an answer!";
+    return;
+  }
+
+  if (selected.value === "c") {
+    result.style.color = "green";
+    result.innerText = "Correct! Excellent work! 🎉";
+  } else {
+    result.style.color = "red";
+    result.innerText = "Incorrect. Try again!";
+  }
+}
+</script>
+
+</body>
+</html>

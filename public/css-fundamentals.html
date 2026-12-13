@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Fundamentals | LearnSphere</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.lesson-page {
+  max-width: 950px;
+  margin: 60px auto;
+  padding: 30px;
+  color: #22223b;
+}
+.lesson-page h1 { color: #7952e8; font-size: 42px; }
+.lesson-box {
+  background: #f5f1ff;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 14px;
+}
+.example {
+  background: #24213f;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+.lesson-page button {
+  background: #7952e8;
+  color: white;
+  border: 0;
+  padding: 13px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+</style>
+</head>
+<body>
+<main class="lesson-page">
+
+<a href="web-development.html">← Back to Course</a>
+
+<h1>Module 2: CSS Fundamentals</h1>
+<p>Welcome to your second Web Development lesson!</p>
+
+<div class="lesson-box">
+<h2>1. What is CSS?</h2>
+<p>CSS stands for Cascading Style Sheets. It makes websites beautiful by controlling colors, fonts and layouts.</p>
+</div>
+
+<div class="lesson-box">
+<h2>2. CSS Colors</h2>
+<p>CSS allows us to change the color of text and backgrounds.</p>
+<div class="example">
+h1 {<br>
+&nbsp;&nbsp;color: purple;<br>
+&nbsp;&nbsp;background-color: lavender;<br>
+}
+</div>
+</div>
+
+<div class="lesson-box">
+<h2>3. CSS Fonts</h2>
+<p>We can change the size and style of text.</p>
+<div class="example">
+p {<br>
+&nbsp;&nbsp;font-size: 20px;<br>
+&nbsp;&nbsp;font-family: Arial;<br>
+}
+</div>
+</div>
+
+<div class="lesson-box">
+<h2>4. CSS Spacing</h2>
+<p>Padding creates space inside an element. Margin creates space outside an element.</p>
+<div class="example">
+.card {<br>
+&nbsp;&nbsp;padding: 20px;<br>
+&nbsp;&nbsp;margin: 15px;<br>
+&nbsp;&nbsp;border-radius: 12px;<br>
+}
+</div>
+</div>
+
+<div class="lesson-box">
+<h2>5. Test Your Knowledge</h2>
+<p><strong>Which CSS property changes the text color?</strong></p>
+
+<label><input type="radio" name="answer" value="a"> background</label><br>
+<label><input type="radio" name="answer" value="b"> color</label><br>
+<label><input type="radio" name="answer" value="c"> margin</label><br>
+
+<button onclick="checkAnswer()">Submit Answer</button>
+<p id="result"></p>
+</div>
+
+<a href="web-development.html">← Back to Course</a>
+
+</main>
+
+<script>
+function checkAnswer() {
+  const answer = document.querySelector('input[name="answer"]:checked');
+  const result = document.getElementById("result");
+
+  if (!answer) {
+    result.textContent = "Please select an answer!";
+    return;
+  }
+
+  if (answer.value === "b") {
+    result.textContent = "Correct! Great job! 🎉";
+    result.style.color = "green";
+  } else {
+    result.textContent = "Not quite. Try again!";
+    result.style.color = "red";
+  }
+}
+</script>
+</body>
+</html>
