@@ -1,216 +1,98 @@
-
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="LearnSphere is your destination for online learning, courses, quizzes and rewards.">
-    <title>LearnSphere | Learn. Grow. Achieve.</title>
-    <link rel="stylesheet" href="style.css">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Description" content="LearnSphere is your destination for online learning, courses, quizzes and rewards.">
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2775.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; color: #0000e9; -webkit-text-stroke: #0000e9}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.0px 'Apple Symbols'; color: #000000; color: rgba(0, 0, 0, 0.85); -webkit-text-stroke: rgba(0, 0, 0, 0.85)}
+    p.p5 {margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
+    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Apple Color Emoji'; -webkit-text-stroke: #000000}
+    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000; min-height: 14.0px}
+    p.p9 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.0px Times; -webkit-text-stroke: #000000}
+    span.s1 {text-decoration: underline ; font-kerning: none}
+    span.s2 {font-kerning: none; color: #000000; -webkit-text-stroke: 0px #000000}
+    span.s3 {text-decoration: underline ; font-kerning: none; color: #0000e9; -webkit-text-stroke: 0px #0000e9}
+    span.s4 {font: 13.0px Courier; text-decoration: underline ; font-kerning: none}
+    span.s5 {font-kerning: none; background-color: #b3b3b3}
+    span.s6 {font-kerning: none}
+    span.s7 {font: 12.0px 'Times New Roman'; text-decoration: underline ; font-kerning: none}
+    span.s8 {font: 12.0px Times; font-kerning: none}
+    span.s9 {font: 12.0px 'Apple Color Emoji'; font-kerning: none}
+    span.s10 {font: 12.0px 'Times New Roman'; text-decoration: underline ; font-kerning: none; color: #0000e9; -webkit-text-stroke: 0px #0000e9}
+  </style>
 </head>
 <body>
-
-    <!-- Navigation -->
-    <header class="navbar">
-        <a href="#" class="logo">Learn<span>Sphere.</span></a>
-
-        <nav class="nav-links" id="navLinks">
-            <a href="#home">Home</a>
-            <a href="#courses">Courses</a>
-            <a href="#features">Features</a>
-            <a href="#about">About</a>
-        </nav>
-
-        <div class="nav-actions">
-            <a href="#courses" class="login-btn">Explore</a>
-            <a href="#signup" class="signup-btn">Get Started</a>
-        </div>
-
-        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
-            ☰
-        </button>
-    </header>
-
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <span class="tag">YOUR FUTURE STARTS HERE</span>
-
-            <h1>
-                Learn New Skills.<br>
-                <span>Unlock Your Potential.</span>
-            </h1>
-
-            <p>
-                Discover exciting courses, learn from anywhere,
-                complete challenges and earn rewards while
-                building your future.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#courses" class="primary-btn">Explore Courses →</a>
-                <a href="#features" class="secondary-btn">Discover More</a>
-            </div>
-
-            <div class="hero-stats">
-                <div>
-                    <h3>50+</h3>
-                    <p>Courses</p>
-                </div>
-                <div>
-                    <h3>10K+</h3>
-                    <p>Learners</p>
-                </div>
-                <div>
-                    <h3>100%</h3>
-                    <p>Growth Mindset</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="hero-visual">
-            <div class="learning-card">
-                <div class="card-icon">🎓</div>
-                <h3>Your Learning Journey</h3>
-                <p>Every step takes you closer to success.</p>
-
-                <div class="progress-info">
-                    <span>Weekly progress</span>
-                    <strong>75%</strong>
-                </div>
-
-                <div class="progress-bar">
-                    <div></div>
-                </div>
-
-                <div class="reward">
-                    <span>🏆</span>
-                    <div>
-                        <strong>Keep Growing!</strong>
-                        <small>Every lesson counts.</small>
-                    </div>
-                </div>
-            </div>
-
-            <div class="floating-badge badge-one">✨ Learn Daily</div>
-            <div class="floating-badge badge-two">🪙 Earn Rewards</div>
-        </div>
-    </section>
-
-    <!-- Courses Section -->
-    <section class="courses section" id="courses">
-        <div class="section-heading">
-            <span class="tag">LEARN SOMETHING NEW</span>
-            <h2>Explore Our Popular Courses</h2>
-            <p>Find the right course and start building your skills.</p>
-        </div>
-
-        <div class="course-grid">
-
-            <div class="course-card">
-                <div class="course-image web-image">💻</div>
-                <div class="course-details">
-                    <span class="category">Technology</span>
-                    <h3>Web Development</h3>
-                    <p>Learn HTML, CSS and JavaScript from the basics.</p>
-                    <div class="course-footer">
-                        <span>Beginner</span>
-                        <a href="#signup">Explore →</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="course-card">
-                <div class="course-image design-image">🎨</div>
-                <div class="course-details">
-                    <span class="category">Creative Skills</span>
-                    <h3>UI/UX Design</h3>
-                    <p>Understand design principles and create beautiful interfaces.</p>
-                    <div class="course-footer">
-                        <span>Beginner</span>
-                        <a href="#signup">Explore →</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="course-card">
-                <div class="course-image data-image">📊</div>
-                <div class="course-details">
-                    <span class="category">Technology</span>
-                    <h3>Data Analytics</h3>
-                    <p>Learn to understand data and make smarter decisions.</p>
-                    <div class="course-footer">
-                        <span>Intermediate</span>
-                        <a href="#signup">Explore →</a>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Features Section -->
-    <section class="features section" id="features">
-        <div class="section-heading">
-            <span class="tag">WHY LEARNSPHERE?</span>
-            <h2>Learning Made More Exciting</h2>
-            <p>More than just watching lessons. Experience learning differently.</p>
-        </div>
-
-        <div class="feature-grid">
-            <div class="feature-card">
-                <div class="feature-icon">📚</div>
-                <h3>Learn at Your Pace</h3>
-                <p>Access recorded lessons and learn whenever you want.</p>
-            </div>
-
-            <div class="feature-card">
-                <div class="feature-icon">🧠</div>
-                <h3>Test Your Knowledge</h3>
-                <p>Complete quizzes and challenges to improve your understanding.</p>
-            </div>
-
-            <div class="feature-card">
-                <div class="feature-icon">🪙</div>
-                <h3>Earn Rewards</h3>
-                <p>Collect coins by completing learning activities.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="about section" id="about">
-        <div>
-            <span class="tag">ABOUT LEARNSPHERE</span>
-            <h2>Making Learning a Rewarding Experience</h2>
-            <p>
-                LearnSphere brings education and motivation together.
-                Our goal is to make learning accessible, engaging and
-                rewarding for everyone.
-            </p>
-            <a href="#courses" class="primary-btn">Start Learning →</a>
-        </div>
-
-        <div class="about-visual">
-            <div class="about-circle">🚀</div>
-            <h3>Dream Big. Learn More.</h3>
-            <p>Your journey to success begins with one lesson.</p>
-        </div>
-    </section>
-
-    <!-- Call to Action -->
-    <section class="cta" id="signup">
-        <h2>Ready to Start Your Learning Journey?</h2>
-        <p>Take the first step towards a better version of yourself.</p>
-        <a href="#courses" class="cta-btn">Explore Courses →</a>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <a href="#home" class="logo">Learn<span>Sphere.</span></a>
-        <p>Learn. Grow. Achieve. © 2026 LearnSphere.</p>
-    </footer>
-
-    <script src="script.js"></script>
+<p class="p1"><span class="s1">LearnSphere.</span></p>
+<p class="p1"><span class="s1">Home</span><span class="s2"> </span><span class="s1">Courses</span><span class="s2"> </span><span class="s1">Features</span><span class="s2"> </span><span class="s1">About</span></p>
+<p class="p2"><span class="s3">Explore</span><span class="s1"> </span><span class="s4">Sign Up</span></p>
+<p class="p3"><span class="s5">☰</span></p>
+<p class="p2"><span class="s6">YOUR FUTURE STARTS HERE</span></p>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>Learn New Skills.<br>
+Unlock Your Potential.</b></span></h1>
+<p class="p5"><span class="s6">Discover exciting courses, learn from anywhere, complete challenges and earn rewards while building your future.</span></p>
+<p class="p1"><span class="s1">Explore Courses </span><span class="s7">→</span><span class="s2"> </span><span class="s1">Discover More</span></p>
+<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>50+</b></span></h3>
+<p class="p5"><span class="s6">Courses</span></p>
+<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>10K+</b></span></h3>
+<p class="p5"><span class="s6">Learners</span></p>
+<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>100%</b></span></h3>
+<p class="p5"><span class="s6">Growth Mindset</span></p>
+<p class="p7"><span class="s6">🎓</span></p>
+<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>Your Learning Journey</b></span></h3>
+<p class="p5"><span class="s6">Every step takes you closer to success.</span></p>
+<p class="p2"><span class="s6">Weekly progress <b>75%</b><b></b></span></p>
+<p class="p8"><span class="s6"></span><br></p>
+<p class="p7"><span class="s6">🏆</span></p>
+<p class="p9"><span class="s8"><b>Keep Growing!</b> </span><span class="s6">Every lesson counts.</span></p>
+<p class="p2"><span class="s9">✨</span><span class="s6"> Learn Daily</span></p>
+<p class="p2"><span class="s9">🪙</span><span class="s6"> Earn Rewards</span></p>
+<p class="p2"><span class="s6">LEARN SOMETHING NEW</span></p>
+<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>Explore Our Popular Courses</b></span></h2>
+<p class="p5"><span class="s6">Find the right course and start building your skills.</span></p>
+<p class="p7"><span class="s6">💻</span></p>
+<p class="p2"><span class="s6">Technology</span></p>
+<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>Web Development</b></span></h3>
+<p class="p5"><span class="s6">Learn HTML, CSS and JavaScript from the basics.</span></p>
+<p class="p2"><span class="s6">Beginner </span><span class="s3">Explore </span><span class="s10">→</span></p>
+<p class="p7"><span class="s6">🎨</span></p>
+<p class="p2"><span class="s6">Creative Skills</span></p>
+<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>UI/UX Design</b></span></h3>
+<p class="p5"><span class="s6">Understand design principles and create beautiful interfaces.</span></p>
+<p class="p2"><span class="s6">Beginner </span><span class="s3">Explore </span><span class="s10">→</span></p>
+<p class="p7"><span class="s6">📊</span></p>
+<p class="p2"><span class="s6">Technology</span></p>
+<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>Data Analytics</b></span></h3>
+<p class="p5"><span class="s6">Learn to understand data and make smarter decisions.</span></p>
+<p class="p2"><span class="s6">Intermediate </span><span class="s3">Explore </span><span class="s10">→</span></p>
+<p class="p2"><span class="s6">WHY LEARNSPHERE?</span></p>
+<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>Learning Made More Exciting</b></span></h2>
+<p class="p5"><span class="s6">More than just watching lessons. Experience learning differently.</span></p>
+<p class="p7"><span class="s6">📚</span></p>
+<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>Learn at Your Pace</b></span></h3>
+<p class="p5"><span class="s6">Access recorded lessons and learn whenever you want.</span></p>
+<p class="p7"><span class="s6">🧠</span></p>
+<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>Test Your Knowledge</b></span></h3>
+<p class="p5"><span class="s6">Complete quizzes and challenges to improve your understanding.</span></p>
+<p class="p7"><span class="s6">🪙</span></p>
+<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>Earn Rewards</b></span></h3>
+<p class="p5"><span class="s6">Collect coins by completing learning activities.</span></p>
+<p class="p2"><span class="s6">ABOUT LEARNSPHERE</span></p>
+<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>Making Learning a Rewarding Experience</b></span></h2>
+<p class="p5"><span class="s6">LearnSphere brings education and motivation together. Our goal is to make learning accessible, engaging and rewarding for everyone.</span></p>
+<p class="p1"><span class="s1">Start Learning </span><span class="s7">→</span></p>
+<p class="p7"><span class="s6">🚀</span></p>
+<h3 style="margin: 0.0px 0.0px 14.0px 0.0px; font: 14.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>Dream Big. Learn More.</b></span></h3>
+<p class="p5"><span class="s6">Your journey to success begins with one lesson.</span></p>
+<h2 style="margin: 0.0px 0.0px 14.9px 0.0px; font: 18.0px Times; -webkit-text-stroke: #000000"><span class="s6"><b>Ready to Start Your Learning Journey?</b></span></h2>
+<p class="p5"><span class="s6">Take the first step towards a better version of yourself.</span></p>
+<p class="p1"><span class="s1">Explore Courses </span><span class="s7">→</span></p>
+<p class="p1"><span class="s1">LearnSphere.</span></p>
+<p class="p5"><span class="s6">Learn. Grow. Achieve. © 2026 LearnSphere.</span></p>
 </body>
 </html>

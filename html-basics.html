@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Basics | LearnSphere</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.lesson-page {
+  max-width: 950px;
+  margin: 60px auto;
+  padding: 30px;
+  color: #22223b;
+}
+.lesson-page h1 { color: #7952e8; font-size: 42px; }
+.lesson-box {
+  background: #f5f1ff;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 14px;
+}
+.example {
+  background: #24213f;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+.lesson-page button {
+  background: #7952e8;
+  color: white;
+  border: 0;
+  padding: 13px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+.result { font-weight: bold; margin-top: 15px; }
+</style>
+</head>
+<body>
+<main class="lesson-page">
+
+<a href="web-development.html">← Back to Course</a>
+
+<h1>Module 1: HTML Basics</h1>
+<p>Welcome to your first Web Development lesson!</p>
+
+<div class="lesson-box">
+<h2>1. What is HTML?</h2>
+<p>HTML stands for HyperText Markup Language. It is used to create the structure of webpages.</p>
+</div>
+
+<div class="lesson-box">
+<h2>2. HTML Headings</h2>
+<p>Headings help organize webpage content.</p>
+<div class="example">
+&lt;h1&gt;My First Website&lt;/h1&gt;<br>
+&lt;h2&gt;Welcome to LearnSphere&lt;/h2&gt;
+</div>
+</div>
+
+<div class="lesson-box">
+<h2>3. HTML Paragraphs</h2>
+<p>The paragraph tag is used to display normal text.</p>
+<div class="example">
+&lt;p&gt;I am learning HTML!&lt;/p&gt;
+</div>
+</div>
+
+<div class="lesson-box">
+<h2>4. HTML Links</h2>
+<p>The anchor tag creates clickable links.</p>
+<div class="example">
+&lt;a href="https://example.com"&gt;Visit Website&lt;/a&gt;
+</div>
+</div>
+
+<div class="lesson-box">
+<h2>5. Test Your Knowledge</h2>
+<p><strong>Which HTML tag creates the largest heading?</strong></p>
+
+<label><input type="radio" name="answer" value="a"> &lt;h6&gt;</label><br>
+<label><input type="radio" name="answer" value="b"> &lt;h1&gt;</label><br>
+<label><input type="radio" name="answer" value="c"> &lt;p&gt;</label><br>
+
+<button onclick="checkAnswer()">Submit Answer</button>
+<p class="result" id="result"></p>
+</div>
+
+<a href="web-development.html">← Back to Course</a>
+
+</main>
+
+<script>
+function checkAnswer() {
+  const answer = document.querySelector('input[name="answer"]:checked');
+  const result = document.getElementById("result");
+
+  if (!answer) {
+    result.textContent = "Please select an answer!";
+    return;
+  }
+
+  if (answer.value === "b") {
+    result.textContent = "Correct! Great job! 🎉";
+    result.style.color = "green";
+  } else {
+    result.textContent = "Not quite. Try again!";
+    result.style.color = "red";
+  }
+}
+</script>
+</body>
+</html>
