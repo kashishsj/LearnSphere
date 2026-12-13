@@ -1,2 +1,61 @@
-<!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta http-equiv="refresh" content="0; url=/?auth=signup"><title>Sign up | LearnSphere</title></head><body><p>Opening LearnSphere signup… <a href="/?auth=signup">Continue to create an account</a></p></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up | LearnSphere</title>
+<meta name="description" content="Create a LearnSphere account to save courses and track your learning progress.">
+<link rel="canonical" href="https://learnsphere-5pz4.onrender.com/signup.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="style.css">
+<style>
+.auth-box {
+    max-width: 450px;
+    margin: 70px auto;
+    padding: 35px;
+    background: #f5f1ff;
+    border-radius: 20px;
+}
+.auth-box h1 { color: #7952e8; text-align: center; }
+.auth-box input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+.auth-box button {
+    width: 100%;
+    padding: 14px;
+    background: #7952e8;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+}
+.auth-box p { text-align: center; }
+.auth-box a { color: #7952e8; }
+</style>
+</head>
+<body>
+<div class="auth-box">
+<h1>Join LearnSphere 🎓</h1>
+<p>Create your student account</p>
+
+<form id="signupForm">
+<input type="text" id="name" placeholder="Full Name" required>
+<input type="email" id="email" placeholder="Email Address" required>
+<input type="password" id="password" placeholder="Create Password" minlength="8" required>
+<input type="password" id="confirm" placeholder="Confirm Password" minlength="8" required>
+<button type="submit">Create Account</button>
+</form>
+
+<p id="message"></p>
+<p>Already have an account? <a href="login.html">Login</a></p>
+<a href="index.html">← Back to Home</a>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

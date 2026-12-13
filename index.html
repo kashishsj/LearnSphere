@@ -1,79 +1,222 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Explore practical LearnSphere courses in web development, UI/UX design, data analytics, writing and more. Learn at your own pace and track your progress." />
-    <link rel="canonical" href="https://learnsphere-5pz4.onrender.com/" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="theme-color" content="#f6f7fb" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="LearnSphere — practical courses for curious minds" />
-    <meta property="og:description" content="Explore practical courses, learn at your own pace and track your progress with LearnSphere." />
-    <meta property="og:image" content="https://learnsphere-5pz4.onrender.com/learnsphere-learning.svg" />
-    <title>LearnSphere — Web Development, Design &amp; Skills Courses</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  </head>
-  <body>
-    <div class="announcement"><span class="announcement-dot"></span> Your next chapter starts with one lesson</div>
-    <header class="site-header">
-      <a class="brand" href="#home" aria-label="LearnSphere home"><span class="brand-mark">L</span>learn<span>sphere</span></a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#courses">Courses</a><a href="#how-it-works">How it works</a><a href="#about">About</a>
-      </nav>
-      <div class="header-actions" id="headerActions"><button class="button button-quiet" data-open-auth="signin">Log in</button><button class="button button-dark" data-open-auth="signup">Get started <span>↗</span></button></div>
-      <button class="mobile-menu" id="menuBtn" aria-label="Open navigation">☰</button>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore LearnSphere courses in web development, UI/UX design and data analytics. Learn at your own pace and track your progress.">
+    <link rel="canonical" href="https://learnsphere-5pz4.onrender.com/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="LearnSphere | Learn. Grow. Achieve.">
+    <meta property="og:description" content="Explore courses, learn at your own pace and track your progress with LearnSphere.">
+    <meta property="og:image" content="https://learnsphere-5pz4.onrender.com/learnsphere-learning.svg">
+    <title>LearnSphere | Learn. Grow. Achieve.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#" class="logo">Learn<span>Sphere.</span></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="#courses" class="login-btn">Explore</a>
+            <a href="signup.html" class="signup-btn">Get Started</a>
+        </div>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+            ☰
+        </button>
     </header>
 
-    <main>
-      <section class="hero" id="home">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-icon">✳</span> A little progress, every day</div>
-          <h1>Make room for<br />what you can <em>become.</em></h1>
-          <p>Thoughtful courses for curious minds. Learn practical skills at your own pace and keep track of every step forward.</p>
-          <div class="hero-actions"><a class="button button-dark button-large" href="#courses">Explore courses <span>↗</span></a><a class="text-link" href="#how-it-works">How it works <span>↓</span></a></div>
-          <div class="social-proof"><div class="avatar-stack"><span>J</span><span>M</span><span>A</span><span>+</span></div><div><strong>Keep learning, your way</strong><small>Build a routine that works for you</small></div></div>
-        </div>
-        <div class="hero-art" aria-label="Learning progress illustration">
-          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-          <div class="art-note note-top"><span class="note-symbol">✦</span><div><b>A new idea</b><small>Just around the corner</small></div></div>
-          <div class="art-card"><div class="art-card-top"><span class="mini-label">YOUR LEARNING SPACE</span><span class="more-dots">•••</span></div><div class="art-illustration"><div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div><div class="path"></div><span class="plant plant-one">✳</span><span class="plant plant-two">✳</span><div class="person"><i></i><b></b><span></span></div></div><div class="art-card-foot"><div><small>THIS WEEK</small><b>One step at a time.</b></div><div class="progress-ring"><span>72<small>%</small></span></div></div></div>
-          <div class="art-note note-bottom"><span class="note-symbol note-lime">↗</span><div><b>Progress adds up</b><small>Celebrate the small wins</small></div></div>
-          <span class="spark spark-a">✳</span><span class="spark spark-b">✦</span>
-        </div>
-      </section>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tag">YOUR FUTURE STARTS HERE</span>
 
-      <section class="trust-strip"><span>START WITH A SUBJECT YOU LOVE</span><div><b>Creative</b><i></i><b>Technology</b><i></i><b>Business</b><i></i><b>Personal growth</b></div></section>
+            <h1>
+                Learn New Skills.<br>
+                <span>Unlock Your Potential.</span>
+            </h1>
 
-      <section class="courses section-wrap" id="courses">
-        <div class="section-heading"><div><div class="eyebrow">THE COURSE LIBRARY</div><h2>Curiosity looks good<br />on you.</h2></div><p>Pick a starting point. Your learning dashboard will keep your courses and progress together.</p></div>
+            <p>
+                Discover exciting courses, learn from anywhere,
+                complete challenges and earn rewards while
+                building your future.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#courses" class="primary-btn">Explore Courses →</a>
+                <a href="#features" class="secondary-btn">Discover More</a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <h3>50+</h3>
+                    <p>Courses</p>
+                </div>
+                <div>
+                    <h3>10K+</h3>
+                    <p>Learners</p>
+                </div>
+                <div>
+                    <h3>100%</h3>
+                    <p>Growth Mindset</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="learning-card">
+                <div class="card-icon">🎓</div>
+                <h3>Your Learning Journey</h3>
+                <p>Every step takes you closer to success.</p>
+
+                <div class="progress-info">
+                    <span>Weekly progress</span>
+                    <strong>75%</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div></div>
+                </div>
+
+                <div class="reward">
+                    <span>🏆</span>
+                    <div>
+                        <strong>Keep Growing!</strong>
+                        <small>Every lesson counts.</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="floating-badge badge-one">✨ Learn Daily</div>
+            <div class="floating-badge badge-two">🪙 Earn Rewards</div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses section" id="courses">
+        <div class="section-heading">
+            <span class="tag">LEARN SOMETHING NEW</span>
+            <h2>Explore Our Popular Courses</h2>
+            <p>Find the right course and start building your skills.</p>
+        </div>
+
         <div class="course-grid" id="courseGrid">
-          <article class="course-card"><div class="course-art lavender"><img class="course-art-image" src="/web-development.svg" alt="Abstract illustration for a web development course" /><span class="course-category">Technology</span></div><div class="course-info"><div class="course-meta"><span>Beginner</span><span>·</span><span>6 weeks</span></div><h3>Web Development</h3><p>Build your first website and understand the foundations of the modern web.</p><a class="course-enroll" href="#courses">View details <span>↗</span></a></div></article>
-          <article class="course-card"><div class="course-art peach"><img class="course-art-image" src="/ui-ux-design.svg" alt="Abstract illustration for a UI and UX design course" /><span class="course-category">Creative skills</span></div><div class="course-info"><div class="course-meta"><span>Beginner</span><span>·</span><span>4 weeks</span></div><h3>UI/UX Design</h3><p>Learn how thoughtful design turns everyday problems into useful experiences.</p><a class="course-enroll" href="#courses">View details <span>↗</span></a></div></article>
-          <article class="course-card"><div class="course-art lime"><img class="course-art-image" src="/data-analytics.svg" alt="Abstract illustration for a data analytics course" /><span class="course-category">Technology</span></div><div class="course-info"><div class="course-meta"><span>Intermediate</span><span>·</span><span>8 weeks</span></div><h3>Data Analytics</h3><p>Find the story in data and turn observations into confident decisions.</p><a class="course-enroll" href="#courses">View details <span>↗</span></a></div></article>
-          <article class="course-card"><div class="course-art blue"><img class="course-art-image" src="/creative-writing.svg" alt="Abstract illustration for a creative writing course" /><span class="course-category">Creative skills</span></div><div class="course-info"><div class="course-meta"><span>All levels</span><span>·</span><span>3 weeks</span></div><h3>Creative Writing</h3><p>Build a writing habit, find your voice and bring your ideas to life.</p><a class="course-enroll" href="#courses">View details <span>↗</span></a></div></article>
-          <article class="course-card"><div class="course-art pink"><img class="course-art-image" src="/digital-marketing.svg" alt="Abstract illustration for a digital marketing course" /><span class="course-category">Business</span></div><div class="course-info"><div class="course-meta"><span>Beginner</span><span>·</span><span>5 weeks</span></div><h3>Digital Marketing</h3><p>Reach the right people and grow a thoughtful online presence.</p><a class="course-enroll" href="#courses">View details <span>↗</span></a></div></article>
-          <article class="course-card"><div class="course-art mint"><img class="course-art-image" src="/mindful-productivity.svg" alt="Abstract illustration for a mindful productivity course" /><span class="course-category">Personal growth</span></div><div class="course-info"><div class="course-meta"><span>All levels</span><span>·</span><span>2 weeks</span></div><h3>Mindful Productivity</h3><p>Make space for focused work, meaningful breaks and a sustainable routine.</p><a class="course-enroll" href="#courses">View details <span>↗</span></a></div></article>
+
+            <div class="course-card">
+                <div class="course-image web-image">💻</div>
+                <div class="course-details">
+                    <span class="category">Technology</span>
+                    <h3>Web Development</h3>
+                    <p>Learn HTML, CSS and JavaScript from the basics.</p>
+                    <div class="course-footer">
+                        <span>Beginner</span>
+                        <a href="#signup">Explore →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-image design-image">🎨</div>
+                <div class="course-details">
+                    <span class="category">Creative Skills</span>
+                    <h3>UI/UX Design</h3>
+                    <p>Understand design principles and create beautiful interfaces.</p>
+                    <div class="course-footer">
+                        <span>Beginner</span>
+                        <a href="#signup">Explore →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-image data-image">📊</div>
+                <div class="course-details">
+                    <span class="category">Technology</span>
+                    <h3>Data Analytics</h3>
+                    <p>Learn to understand data and make smarter decisions.</p>
+                    <div class="course-footer">
+                        <span>Intermediate</span>
+                        <a href="#signup">Explore →</a>
+                    </div>
+                </div>
+            </div>
+
         </div>
-      </section>
+    </section>
 
-      <section class="dashboard-strip" id="dashboard" hidden>
-        <div class="section-wrap dashboard-inner"><div><div class="eyebrow">YOUR LEARNING SPACE</div><h2>Welcome back, <span id="welcomeName">learner</span>.</h2><p>Your enrolled courses and progress will show up here.</p></div><div class="enrollment-list" id="enrollmentList"></div></div>
-      </section>
+    <!-- Features Section -->
+    <section class="features section" id="features">
+        <div class="section-heading">
+            <span class="tag">WHY LEARNSPHERE?</span>
+            <h2>Learning Made More Exciting</h2>
+            <p>More than just watching lessons. Experience learning differently.</p>
+        </div>
 
-      <section class="how-section section-wrap" id="how-it-works">
-        <div class="how-intro"><div class="eyebrow">SIMPLE BY DESIGN</div><h2>Make learning<br />part of your life.</h2><p>No pressure to rush. Just useful lessons, a clear next step and a place to see how far you’ve come.</p></div>
-        <div class="steps"><article><span>01</span><div class="step-icon">⌕</div><h3>Find your thing</h3><p>Browse practical courses and choose what feels interesting right now.</p></article><article><span>02</span><div class="step-icon">↗</div><h3>Learn at your pace</h3><p>Sign up, save a course and work through lessons on your schedule.</p></article><article><span>03</span><div class="step-icon">✳</div><h3>See your progress</h3><p>Your dashboard remembers what you’re learning and where you left off.</p></article></div>
-      </section>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📚</div>
+                <h3>Learn at Your Pace</h3>
+                <p>Access recorded lessons and learn whenever you want.</p>
+            </div>
 
-      <section class="about-banner section-wrap" id="about"><div class="about-stamp">LEARN<br />A LITTLE<br />EVERY DAY <span>✳</span></div><div><div class="eyebrow">A NOTE FROM LEARNSPHERE</div><h2>Growth isn’t a race.<br /><em>It’s a practice.</em></h2><p>LearnSphere is a welcoming place to stay curious, build useful skills and keep showing up for the goals that matter to you.</p></div><a class="button button-light" href="#courses">Find your next course <span>↗</span></a></section>
-    </main>
-    <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">L</span>learn<span>sphere</span></a><p>A little progress goes a long way.</p><span>© <span id="year"></span> LearnSphere</span></footer>
+            <div class="feature-card">
+                <div class="feature-icon">🧠</div>
+                <h3>Test Your Knowledge</h3>
+                <p>Complete quizzes and challenges to improve your understanding.</p>
+            </div>
 
-    <dialog class="auth-dialog" id="authDialog" aria-labelledby="authTitle"><button class="dialog-close" id="closeDialog" aria-label="Close">×</button><div class="auth-aside"><span class="brand brand-light"><span class="brand-mark">L</span>learn<span>sphere</span></span><div><div class="eyebrow">YOUR NEXT CHAPTER</div><h2>Good things grow<br />one lesson at a time.</h2></div><span class="auth-aside-foot">Learn a little. Grow a lot. ✳</span></div><div class="auth-form-wrap"><div class="eyebrow" id="authEyebrow">WELCOME BACK</div><h2 id="authTitle">Log in to LearnSphere</h2><p class="auth-description" id="authDescription">Pick up where you left off.</p><form id="authForm"><label id="nameField" hidden>Your name<input name="name" autocomplete="name" placeholder="What should we call you?" /></label><label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com" /></label><label id="passwordLabel">Password<input name="password" type="password" autocomplete="current-password" required minlength="8" placeholder="At least 8 characters" /></label><button class="button button-dark auth-submit" id="authSubmit" type="submit">Log in <span>↗</span></button></form><button class="forgot-link" id="forgotPassword">Forgot your password?</button><p class="auth-switch" id="authSwitch">New to LearnSphere? <button data-switch-auth="signup">Create an account</button></p><p class="auth-message" id="authMessage" role="status" aria-live="polite"></p><p class="auth-terms">By continuing, you agree to learn something new.</p></div></dialog>
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+            <div class="feature-card">
+                <div class="feature-icon">🪙</div>
+                <h3>Earn Rewards</h3>
+                <p>Collect coins by completing learning activities.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div>
+            <span class="tag">ABOUT LEARNSPHERE</span>
+            <h2>Making Learning a Rewarding Experience</h2>
+            <p>
+                LearnSphere brings education and motivation together.
+                Our goal is to make learning accessible, engaging and
+                rewarding for everyone.
+            </p>
+            <a href="#courses" class="primary-btn">Start Learning →</a>
+        </div>
+
+        <div class="about-visual">
+            <div class="about-circle">🚀</div>
+            <h3>Dream Big. Learn More.</h3>
+            <p>Your journey to success begins with one lesson.</p>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta" id="signup">
+        <h2>Ready to Start Your Learning Journey?</h2>
+        <p>Take the first step towards a better version of yourself.</p>
+        <a href="#courses" class="cta-btn">Explore Courses →</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#home" class="logo">Learn<span>Sphere.</span></a>
+        <p>Learn. Grow. Achieve. © 2026 LearnSphere.</p>
+    </footer>
+
     <script type="module" src="/src/main.js"></script>
-  </body>
+</body>
 </html>

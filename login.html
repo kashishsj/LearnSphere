@@ -1,2 +1,72 @@
-<!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta http-equiv="refresh" content="0; url=/?auth=signin"><title>Log in | LearnSphere</title></head><body><p>Opening LearnSphere login… <a href="/?auth=signin">Continue to log in</a></p></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | LearnSphere</title>
+<meta name="description" content="Log in to LearnSphere to access your learning dashboard and courses.">
+<link rel="canonical" href="https://learnsphere-5pz4.onrender.com/login.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="style.css">
+<style>
+.auth-box {
+    max-width: 450px;
+    margin: 70px auto;
+    padding: 35px;
+    background: #f5f1ff;
+    border-radius: 20px;
+}
+.auth-box h1 {
+    color: #7952e8;
+    text-align: center;
+}
+.auth-box input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+.auth-box button {
+    width: 100%;
+    padding: 14px;
+    background: #7952e8;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+}
+.auth-box p { text-align: center; }
+.auth-box a { color: #7952e8; }
+</style>
+</head>
+<body>
+
+<div class="auth-box">
+<h1>Welcome Back! 👋</h1>
+<p>Login to your LearnSphere account</p>
+
+<form id="loginForm">
+<input type="email" id="email"
+placeholder="Email Address" required>
+
+<input type="password" id="password"
+placeholder="Password" required>
+
+<button type="submit">Login</button>
+</form>
+
+<p id="message"></p>
+<p><a href="#" id="resetPassword">Forgot your password?</a></p>
+
+<p>Don't have an account?
+<a href="signup.html">Sign Up</a></p>
+
+<a href="index.html">← Back to Home</a>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
