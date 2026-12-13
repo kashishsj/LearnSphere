@@ -22,7 +22,18 @@ app.get('/robots.txt', (request, response) => {
 });
 app.get('/sitemap.xml', (request, response) => {
   const baseUrl = (process.env.PUBLIC_SITE_URL || process.env.RENDER_EXTERNAL_URL || `${request.protocol}://${request.get('host')}`).replace(/\/$/, '');
-  response.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${baseUrl}/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url></urlset>`);
+  const pages = [
+    '/',
+    '/web-development.html',
+    '/ui-ux-design.html',
+    '/data-analytics.html',
+    '/html-basics.html',
+    '/css-fundamentals.html',
+    '/javascript-basics.html',
+    '/build-website.html'
+  ];
+  const urls = pages.map((page) => `<url><loc>${baseUrl}${page}</loc></url>`).join('');
+  response.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`);
 });
 app.use(express.static(distPath, { etag: true, maxAge: '1h' }));
 app.get('*path', (_request, response) => response.sendFile(path.join(distPath, 'index.html')));
