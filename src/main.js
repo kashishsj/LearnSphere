@@ -8,8 +8,19 @@ const supabase = config.supabaseUrl && config.supabaseAnonKey
 
 const menuButton = document.querySelector('#menuBtn');
 const navLinks = document.querySelector('#navLinks');
-menuButton?.addEventListener('click', () => navLinks?.classList.toggle('active'));
-document.querySelectorAll('.nav-links a').forEach((link) => link.addEventListener('click', () => navLinks?.classList.remove('active')));
+function closeNavigation() {
+  navLinks?.classList.remove('active');
+  menuButton?.setAttribute('aria-expanded', 'false');
+}
+menuButton?.addEventListener('click', () => {
+  const expanded = menuButton.getAttribute('aria-expanded') !== 'true';
+  menuButton.setAttribute('aria-expanded', String(expanded));
+  navLinks?.classList.toggle('active', expanded);
+});
+document.querySelectorAll('.nav-links a').forEach((link) => link.addEventListener('click', closeNavigation));
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') closeNavigation();
+});
 
 const loginForm = document.querySelector('#loginForm');
 const signupForm = document.querySelector('#signupForm');

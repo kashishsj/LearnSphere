@@ -48,16 +48,18 @@
 <p>Login to your LearnSphere account</p>
 
 <form id="loginForm">
+<label class="visually-hidden" for="email">Email address</label>
 <input type="email" id="email"
-placeholder="Email Address" required>
+name="email" autocomplete="email" placeholder="Email Address" required>
 
+<label class="visually-hidden" for="password">Password</label>
 <input type="password" id="password"
-placeholder="Password" required>
+name="password" autocomplete="current-password" placeholder="Password" required>
 
 <button type="submit">Login</button>
 </form>
 
-<p id="message"></p>
+<p id="message" aria-live="polite"></p>
 <p><a href="#" id="resetPassword">Forgot your password?</a></p>
 
 <p>Don't have an account?
