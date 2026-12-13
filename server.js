@@ -9,6 +9,39 @@ const distPath = path.join(root, 'dist');
 
 app.disable('x-powered-by');
 app.set('trust proxy', 1);
+app.use((_request, response, next) => {
+  const supabaseUrl = process.env.SUPABASE_URL;
+  let supabaseConnectSources = '';
+  if (supabaseUrl) {
+    try {
+      const parsed = new URL(supabaseUrl);
+      supabaseConnectSources = ` ${parsed.origin} wss://${parsed.host}`;
+    } catch {
+      // Ignore invalid configuration here; Supabase client reports its own setup error.
+    }
+  }
+  response.set({
+    'Content-Security-Policy': [
+      "default-src 'self'",
+      "base-uri 'self'",
+      "object-src 'none'",
+      "frame-ancestors 'none'",
+      "form-action 'self'",
+      "script-src 'self' 'unsafe-inline'",
+      "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+      "font-src 'self' data: https://fonts.gstatic.com",
+      "img-src 'self' data:",
+      `connect-src 'self'${supabaseConnectSources}`,
+      'upgrade-insecure-requests'
+    ].join('; '),
+    'X-Frame-Options': 'DENY',
+    'X-Content-Type-Options': 'nosniff',
+    'Referrer-Policy': 'strict-origin-when-cross-origin',
+    'Strict-Transport-Security': 'max-age=31536000',
+    'Permissions-Policy': 'camera=(), microphone=(), geolocation=()'
+  });
+  next();
+});
 app.get('/health', (_request, response) => response.json({ status: 'ok' }));
 app.get('/api/config', (_request, response) => {
   response.set('Cache-Control', 'no-store').json({

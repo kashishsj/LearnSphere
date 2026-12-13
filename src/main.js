@@ -25,6 +25,14 @@ const fallbackCourses = [
   { id: 'digital-marketing', title: 'Digital Marketing', category: 'Business', level: 'Beginner', description: 'Understand how to reach the right people and grow an online presence.', duration: '5 weeks', accent: 'pink', icon: '↗' },
   { id: 'mindful-productivity', title: 'Mindful Productivity', category: 'Personal growth', level: 'All levels', description: 'Make space for focused work, meaningful breaks and a more sustainable routine.', duration: '2 weeks', accent: 'mint', icon: '✳' }
 ];
+const courseIllustrations = {
+  'web-development': '/web-development.svg',
+  'ui-ux-design': '/ui-ux-design.svg',
+  'data-analytics': '/data-analytics.svg',
+  'creative-writing': '/creative-writing.svg',
+  'digital-marketing': '/digital-marketing.svg',
+  'mindful-productivity': '/mindful-productivity.svg'
+};
 
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
@@ -40,15 +48,15 @@ function renderCourses() {
   coursesEl.innerHTML = courses.map((course, index) => `
     <article class="course-card">
       <div class="course-art ${escapeHtml(course.accent || ['lavender', 'peach', 'lime'][index % 3])}">
-        <span class="course-category">${escapeHtml(course.category || 'Learning')}</span><span class="course-art-icon">${escapeHtml(course.icon || ['⌘', '◈', '▥'][index % 3])}</span><span class="course-art-orbit"></span>
+        <img class="course-art-image" src="${courseIllustrations[course.slug || course.id] || '/learnsphere-learning.svg'}" alt="Illustration for ${escapeHtml(course.title)}" /><span class="course-category">${escapeHtml(course.category || 'Learning')}</span>
       </div>
-      <div class="course-info"><div class="course-meta"><span>${escapeHtml(course.level || 'All levels')}</span><span>·</span><span>${escapeHtml(course.duration || 'Self paced')}</span></div><h3>${escapeHtml(course.title)}</h3><p>${escapeHtml(course.description)}</p><button class="course-enroll" data-enroll="${escapeHtml(course.id)}">${currentUser ? 'Add to my learning' : 'Explore course'} <span>↗</span></button></div>
+      <div class="course-info"><div class="course-meta"><span>${escapeHtml(course.level || 'All levels')}</span><span>·</span><span>${escapeHtml(course.duration || 'Self paced')}</span></div><h3>${escapeHtml(course.title)}</h3><p>${escapeHtml(course.description)}</p><button class="course-enroll" data-enroll="${escapeHtml(course.id)}">${currentUser ? 'Add to my learning' : 'View details'} <span>↗</span></button></div>
     </article>`).join('');
 }
 
 async function loadCourses() {
   if (supabase) {
-    const { data, error } = await supabase.from('courses').select('id,title,category,level,description,duration').eq('published', true).order('created_at');
+    const { data, error } = await supabase.from('courses').select('id,slug,title,category,level,description,duration').eq('published', true).order('created_at');
     if (!error && data?.length) {
       courses = data;
       renderCourses();
