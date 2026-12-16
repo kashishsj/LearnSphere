@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+Disallow: /dashboard.html
+Disallow: /login.html
+Disallow: /signup.html
+
 Sitemap: https://learnsphere-5pz4.onrender.com/sitemap.xml

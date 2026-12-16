@@ -51,7 +51,7 @@ app.get('/api/config', (_request, response) => {
 });
 app.get('/robots.txt', (request, response) => {
   const baseUrl = (process.env.PUBLIC_SITE_URL || process.env.RENDER_EXTERNAL_URL || `${request.protocol}://${request.get('host')}`).replace(/\/$/, '');
-  response.type('text/plain').send(`User-agent: *\nAllow: /\nSitemap: ${baseUrl}/sitemap.xml\n`);
+  response.type('text/plain').send(`User-agent: *\nAllow: /\n\nDisallow: /dashboard.html\nDisallow: /login.html\nDisallow: /signup.html\n\nSitemap: ${baseUrl}/sitemap.xml\n`);
 });
 app.get('/sitemap.xml', (request, response) => {
   const baseUrl = (process.env.PUBLIC_SITE_URL || process.env.RENDER_EXTERNAL_URL || `${request.protocol}://${request.get('host')}`).replace(/\/$/, '');
